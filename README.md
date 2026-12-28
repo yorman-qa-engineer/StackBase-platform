@@ -28,6 +28,6 @@ Plan de evolución técnica del proyecto:
 ## Cómo verlo en local
 
 1. Cloná el repositorio:
-
 ```bash
-git clone [https://github.com/yorman-qa-engineer/StackBase-platform.git](https://github.com/yorman-qa-engineer/StackBase-platform.git)
+git clone https://github.com/yorman-qa-engineer/StackBase-platform.git
+```
